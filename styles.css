@@ -18,6 +18,7 @@ a:focus-visible,.skip:focus-visible{outline:3px solid var(--navy);outline-offset
 .night a:focus-visible,.skip:focus-visible{outline-color:var(--gold)}
 .skip{position:absolute;left:-999px;top:8px;background:var(--surface);color:var(--navy);padding:8px 12px;z-index:5}
 .skip:focus{left:8px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .wrap{max-width:1040px;margin:0 auto;padding:0 var(--gutter)}
 .col{max-width:var(--column)}
 
