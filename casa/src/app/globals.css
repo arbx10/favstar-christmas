@@ -1,0 +1,122 @@
+/* CASA. Every colour, font and radius below is an FDS token from
+   styles/tokens.css. Do not type a hex here: add or fork a token instead.
+   Sizes follow two FDS scales: web (76, 38, 18, 15, 14) and the interface
+   hero-title (24). No other size is used. */
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--font-sans); font-size: 18px; line-height: 1.55; }
+h1, h2, h3, p { margin: 0; }
+/* FDS: link on surface is about 3.2 to 1, so small links are always underlined. */
+a { color: var(--rule); text-decoration: underline; text-underline-offset: 3px; }
+:focus-visible { outline: 3px solid var(--rule); outline-offset: 2px; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 var(--web-gutter); }
+.column { max-width: var(--web-column); }
+.stack > * + * { margin-top: 16px; }
+.section { padding: 56px 0; }
+
+.site-header { background: var(--surface); border-bottom: 1px solid var(--line); }
+.site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding-top: 12px; padding-bottom: 12px; }
+.brand { display: inline-flex; align-items: center; gap: 10px; color: var(--favstar-navy); text-decoration: none; font-weight: 700; font-size: 24px; }
+/* The logo star is navy: gold is kept for a real check. */
+.brand .star-mark { width: 28px; height: 28px; flex: none; }
+.nav { display: flex; gap: 20px; flex-wrap: wrap; }
+.nav a { color: var(--ink); text-decoration: none; font-size: 15px; display: inline-block; padding: 6px 0; }
+.nav a:hover { text-decoration: underline; }
+
+.hero { background: var(--hero); color: var(--surface); padding: 64px 0 72px; }
+/* FDS: white on hero passes only at 24px or larger. Nothing smaller sits on it. */
+.hero h1 { font-size: clamp(40px, 7vw, 76px); line-height: 1; letter-spacing: -0.02em; font-weight: 700; }
+.hero .lead { font-size: 24px; line-height: 1.3; margin-top: 16px; max-width: 30ch; }
+.hero .card { margin-top: 32px; }
+
+/* paper-text, not paper-label: paper-label is 4.3 to 1 on the page ground. */
+.eyebrow { font-size: 14px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--paper-text); }
+.eyebrow a { color: var(--deep); }
+.title { font-size: 38px; line-height: 1.15; font-weight: 700; color: var(--favstar-navy); }
+.subtitle { font-size: 24px; line-height: 1.25; font-weight: 700; color: var(--favstar-navy); }
+.small { font-size: 15px; line-height: 1.45; color: var(--paper-text); }
+
+.card { background: var(--surface); color: var(--text); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 24px; }
+.card.ruled { border-top: 4px solid var(--rule); }
+.grid { display: grid; gap: 20px; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
+.card a.more { font-weight: 700; }
+
+.chip { display: inline-block; background: var(--rule); color: var(--on-rule); border-radius: var(--radius-pill); padding: 2px 12px; font-size: 14px; font-weight: 700; }
+.chip.plain { background: var(--mist); color: var(--favstar-navy); }
+
+.stat b { display: block; font-size: 38px; line-height: 1; font-variant-numeric: tabular-nums; color: var(--favstar-navy); border-top: 4px solid var(--rule); padding-top: 12px; }
+
+.band { background: var(--band); color: var(--band-text); border-radius: var(--radius-lg); padding: 24px; }
+/* sky, not band-label: band-label is gold, and gold means a check. */
+.band .label { color: var(--sky); font-size: 14px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; }
+.band a { color: var(--band-text); }
+
+.btn { display: inline-block; background: var(--rule); color: var(--on-rule); border: 0; border-radius: var(--radius-md); padding: 12px 20px; font-family: var(--font-sans); font-size: 18px; font-weight: 700; text-decoration: none; cursor: pointer; }
+.btn.quiet { background: var(--surface); color: var(--favstar-navy); border: 1px solid var(--line); }
+.btn[aria-disabled='true'] { opacity: 0.6; cursor: wait; }
+.hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.skip { position: absolute; left: -10000px; top: 8px; background: var(--surface); color: var(--favstar-navy); padding: 8px 12px; border-radius: var(--radius-md); z-index: 10; }
+.skip:focus { left: 8px; }
+main:focus { outline: none; }
+
+form.fields { display: grid; gap: 14px; }
+.row { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); }
+label { display: grid; gap: 4px; font-size: 15px; font-weight: 700; color: var(--paper-text); }
+input, select, textarea { font: inherit; font-size: 18px; color: var(--ink); background: var(--surface); border: 1px solid var(--paper-label); border-radius: var(--radius-md); padding: 10px 12px; width: 100%; }
+label.check { display: flex; gap: 10px; align-items: flex-start; font-weight: 400; }
+label.check input { width: 24px; height: 24px; flex: none; margin-top: 2px; }
+.notice { border-left: 4px solid var(--rule); background: var(--surface); padding: 12px 16px; border-radius: var(--radius-sm); }
+.error { color: var(--paper-ink); border-left-color: var(--accent-orange); }
+
+.listing h3 { font-size: 18px; font-weight: 700; line-height: 1.25; color: var(--favstar-navy); }
+.price { font-size: 24px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.listing ul { list-style: none; padding: 0; margin: 8px 0 0; display: flex; flex-wrap: wrap; gap: 6px; }
+
+.site-footer { background: var(--band); color: var(--band-text); padding: 40px 0; margin-top: 40px; font-size: 15px; }
+.site-footer a { color: var(--band-text); }
+.site-footer .cols { display: flex; gap: 32px; flex-wrap: wrap; justify-content: space-between; }
+
+/* Listing detail facts: label over value, two columns on wide screens. */
+.facts { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; margin: 8px 0 0; }
+.facts div { border-top: 1px solid var(--paper-label); padding-top: 8px; }
+.facts dt { font-size: 14px; color: var(--paper-text); }
+.facts dd { margin: 0; font-size: 18px; font-weight: 700; }
+
+/* Chips sit in a row. In lists every chip is rule blue: the one-gold rule. */
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.facts-line { font-size: 15px; color: var(--paper-text); }
+.description { white-space: pre-line; }
+/* Listers type these: a long unbroken word must wrap, never widen the page. */
+.title, .description, .listing h3, .listing p, .card > p, .facts dd, .who { overflow-wrap: anywhere; }
+
+/* Check states. Outline star: not checked, or check expired. Gold star in a
+   navy chip: checked. Only a real check, or the Trust Centre legend, uses it. */
+.check-state { display: inline-flex; align-items: center; gap: 6px; font-size: 15px; color: var(--text); }
+.check-state svg, .check-chip svg { width: 18px; height: 18px; flex: none; }
+.check-chip { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 4px 8px; background: var(--favstar-navy); color: var(--band-text); border-radius: var(--radius-pill); padding: 4px 14px 4px 10px; font-size: 14px; font-weight: 700; }
+.check-chip .gold { fill: var(--star-gold); }
+.check-chip .check-dates { font-weight: 400; }
+.who { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; font-size: 15px; color: var(--paper-text); }
+.badge-states { display: grid; gap: 16px; margin-bottom: 0; }
+.badge-states div { display: grid; gap: 6px; justify-items: start; }
+.badge-states dd { margin: 0; font-size: 15px; color: var(--paper-text); }
+
+/* Listing form */
+fieldset { border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 16px; margin: 0; display: grid; gap: 14px; min-width: 0; }
+legend { font-size: 18px; font-weight: 700; color: var(--favstar-navy); padding: 0 6px; }
+.hint { font-size: 14px; font-weight: 400; color: var(--paper-text); }
+fieldset.choices { display: flex; flex-wrap: wrap; gap: 8px 20px; border: 0; padding: 0; border-radius: 0; }
+fieldset.choices legend { font-size: 15px; color: var(--paper-text); padding: 0; margin-bottom: 4px; }
+.choices label { display: flex; gap: 8px; align-items: center; font-size: 18px; font-weight: 400; color: var(--ink); }
+.choices input { width: 20px; height: 20px; flex: none; margin: 0; }
+
+/* Staff pages */
+.tabs { display: flex; gap: 20px; flex-wrap: wrap; border-bottom: 1px solid var(--line); }
+.tabs a { display: inline-block; padding: 8px 0; font-size: 15px; font-weight: 700; color: var(--ink); text-decoration: none; }
+.tabs a[aria-current='page'] { color: var(--favstar-navy); border-bottom: 3px solid var(--rule); }
+.inline { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; }
+.inline label { flex: 1 1 160px; }
+.btn.small { font-size: 15px; padding: 8px 14px; }
+.staff-row dl { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 8px 16px; margin-bottom: 0; }
+.staff-row dt { font-size: 14px; color: var(--paper-text); }
+.staff-row dd { margin: 0; font-size: 15px; overflow-wrap: anywhere; }

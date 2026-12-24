@@ -19,6 +19,7 @@ Free and open source, under the MIT licence. See [LICENSE.txt](LICENSE.txt).
 
 - The Christmas page has no cookies, no trackers and no forms.
 - `apps/` holds the live MUKT app pages. [The five apps' source](https://github.com/arbx10/mukt/tree/main/apps) sits in MUKT.
+- `casa/` holds the CASA website code and its ZIP. Its listings are invented.
 - `nodo-demo/` holds the live NODO demo. [Its source](https://github.com/arbx10/knotmemo/tree/main/demo) sits in NODO.
 - Set in Ubuntu. The font licence sits in `fonts/UBUNTU-LICENCE.txt`.
 - Independent project. Not affiliated with, endorsed by or sponsored by OpenAI or Anthropic.
