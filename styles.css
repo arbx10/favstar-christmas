@@ -119,4 +119,5 @@ main.wrap{padding-bottom:56px}
   .hero h1,.lost h1,.foot .big,.hero .lead,.hero .fromto,.hero .fromto a,.top .domain,.foot p{color:#000}
   .foot a,.lost a{color:var(--blue)}
   .gift{break-inside:avoid}
+  .top img,.credit img{filter:brightness(0)}
 }
