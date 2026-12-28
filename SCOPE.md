@@ -1,10 +1,10 @@
 # FREE FOREVER page: scope
 
-Read from the code on 25 Dec 2026. Update this file when the code changes.
+Read from the code on 28 Dec 2026. Update this file when the code changes.
 
 ## What it does and who uses it
 
-- One static page that lists 20 free skills and apps, with download links.
+- One static page that lists 18 free skills and apps, with download links.
 - This copy also serves the live MUKT app pages and the NODO demo.
 - Users: anyone in the places named in the README.
 
