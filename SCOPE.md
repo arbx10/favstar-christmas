@@ -14,6 +14,7 @@ Read from the code on 28 Dec 2026. Update this file when the code changes.
 - Pages in `apps/` and `nodo-demo/` use JavaScript, some with WebAssembly.
 - GitHub Pages hosts it at <https://arbx10.github.io/favstar-christmas/>.
 - The main address is <https://aestrogreen.github.io/>, from a separate repo.
+- This page names that address as the original, for search engines and share cards.
 
 ## Data it stores
 
@@ -39,5 +40,6 @@ Read from the code on 28 Dec 2026. Update this file when the code changes.
 - The security policy tag in `index.html`. It blocks scripts, forms and outside files.
 - `.nojekyll`. It tells GitHub Pages to serve the files as they are.
 - The font files and `UBUNTU-LICENCE.txt`. They must stay together.
-- Files in `apps/`. Change them in MUKT first, then copy them here.
+- App pages in `apps/`. Change them in MUKT first, then copy them here.
+- `apps/index.html` lives only here, so edit it here.
 - Files in `nodo-demo/`. Change them in the NODO repo first.
